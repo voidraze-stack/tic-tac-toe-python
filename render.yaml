@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: tic-tac-toe-python
+    runtime: python
+    plan: free
+    buildCommand: ""
+    startCommand: python3 app.py
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.0
